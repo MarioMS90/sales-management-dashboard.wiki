@@ -1,6 +1,5 @@
 # A-Safe Technical Test - Sales Dashboard
 
-<br>
 
 ## 1. Project Overview
 
