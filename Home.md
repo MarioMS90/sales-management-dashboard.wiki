@@ -1,15 +1,5 @@
 # A-Safe Technical Test - Sales Dashboard
 
-## Table of Contents
-1. [Project Overview](#1-project-overview)
-2. [Design Decisions](#2-design-decisions)
-3. [Domain Model](#3-domain-model)
-4. [Theme System](#4-theme-system)
-5. [Custom Hook](#5-custom-hook-usescrollpagination)
-6. [Performance Optimization](#6-performance-optimization)
-7. [Testing](#7-testing)
-8. [Instructions for Running the Project](#8-instructions-for-running-the-project)
-
 
 ## 1. Project Overview
 
