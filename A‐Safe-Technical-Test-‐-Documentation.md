@@ -97,7 +97,7 @@ To optimize the application, the following strategies are applied:
 
 ## 7. Testing
 
-Due to Cypress not yet supporting component tests in Next.js 14 or higher ([see more](https://nextjs.org/docs/pages/building-your-application/testing/cypress)), I have opted to use **Jest** for component tests and **Cypress** for end-to-end (E2E) tests.
+Due to Cypress not yet supporting component tests in Next.js 14 or higher ([see warning](https://nextjs.org/docs/pages/building-your-application/testing/cypress)), I have opted to use **Jest** for component tests and **Cypress** for end-to-end (E2E) tests.
 
 - **Jest** is used for component testing, with tests stored in the `__tests__` folder at the project root.
 - **Cypress** is used for E2E testing, located in the `cypress` folder.
