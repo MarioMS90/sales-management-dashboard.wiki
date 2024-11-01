@@ -1,7 +1,7 @@
 # A-Safe Technical Test - Sales Dashboard
 
-
-
+<br>
+<br>
 ## 1. Project Overview
 
 The application is a **sales management dashboard** built with **Next.js 15** using the **App Router**.
