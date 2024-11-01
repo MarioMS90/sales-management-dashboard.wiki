@@ -42,7 +42,7 @@ For authentication, the project uses **NextAuth.js v5** configured with the Cred
 - `/src/auth.ts` imports this configuration and defines the Credentials provider setup, as well as utility functions for sign-in and sign-out logic. This file includes the sign-in logic.
 - `signInAction` and `signUpAction` server actions are defined in `/src/lib/auth-actions.ts` and are used in components for authentication handling.
 
-I chose **shadcn/ui** as a UI components library over building components from scratch because it closely aligns with a professional setup—using components that are both highly accessible and well-tested. **Shadcn/ui** provides components through a CLI that adds the source code right into the project, rather than as a complete package. This setup gives me complete control to customize the components however I need, both in terms of functionality and design.
+I chose **shadcn/ui** as a UI components library over building components from scratch because it closely aligns with a professional setup—using components that are both highly accessible and well-tested. **Shadcn/ui** provides components through a CLI that adds the source code right into the project. This setup gives me complete control to customize the components however I need, both in terms of functionality and design.
 
 Using **shadcn/ui** has also sped up the development of this project, letting me focus on other key details and be more productive overall.
 
