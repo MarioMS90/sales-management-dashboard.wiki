@@ -1,5 +1,5 @@
 # A-Safe Technical Test - Sales Dashboard
-
+<br>
 
 ## 1. Project Overview
 
@@ -34,7 +34,7 @@ The main folders in the project structure are:
   - `src/lib`: Server actions, database access functions, and utilities.
   - `src/schemas`: Zod schemas for validation.
   - `src/types`: Type definitions.
-
+<br>
 
 ## 2. Design Decisions
 
@@ -50,7 +50,7 @@ I chose **shadcn/ui** as a UI components library over building components from s
 Using **shadcn/ui** has also sped up the development of this project, letting me focus on other key details and be more productive overall.
 
 Lastly, it’s worth noting that in Tailwind CSS 3, Just-In-Time (JIT) mode is enabled by default
-
+<br>
 
 ## 3. Domain Model
 
@@ -59,12 +59,12 @@ The database schema includes the following tables:
 - **User Table**: Stores user `id`, `name`, `email`, and `password`.
 - **Seller Table**: Stores seller `id`, `name`, `email`, and `avatar`.
 - **Invoice Table**: Stores invoice `id`, `status`, `amount`, `paymentMethod`, `sellerId`, and `createdAt`.
-
+<br>
 
 ## 4. Theme System
 
 A **theme-toggle component** (`theme-toggle.tsx`) is accessible from all pages, allowing users to switch between light, dark, or system themes. This functionality is managed by a `theme-provider.tsx` component using the **next-themes** library, which handles the theme state.
-
+<br>
 
 ## 5. Custom Hook: `useScrollPagination`
 
@@ -86,7 +86,7 @@ The `useScrollPagination` hook is designed for efficient data fetching when scro
 
 - **Intersection Observer**:
   - Observes `refToObserve`. When it intersects, `handleIntersection` is triggered to load more data.
-
+<br>
 
 ## 6. Performance Optimization
 
@@ -97,7 +97,7 @@ To optimize the application, the following strategies are applied:
 - **Lighthouse Testing**: The application scores 99 for performance, accessibility, best practices, and SEO in Google Lighthouse, specifically on mobile.
 
 **Production Testing** was completed using the deployed version at: [a-safe-technical-test-roan.vercel.app](https://a-safe-technical-test-roan.vercel.app/)
-
+<br>
 
 ## 7. Testing
 
@@ -111,7 +111,7 @@ To run the tests, use the following commands:
 pnpm run test
 pnpm run cypress:open
 ```
-
+<br>
 
 ## 8. Instructions for Running the Project
 
