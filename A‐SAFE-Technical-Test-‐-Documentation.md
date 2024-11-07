@@ -102,11 +102,20 @@ Due to Cypress not yet supporting component tests in Next.js 14 or higher ([see 
 - **Jest** is used for component testing, with tests stored in the `__tests__` folder at the project root.
 - **Cypress** is used for E2E testing, located in the `cypress` folder.
 
-To run the tests, use the following commands:
-```bash
-pnpm run test
-pnpm run cypress:open
-```
+6. To run the tests, use the following commands:
+
+    Unit tests:
+    ```shell
+    pnpm run test
+    ```
+
+    E2E tests:
+    ```shell
+    pnpm run build && pnpm run start
+    
+    // In a new terminal, open Cypress:
+    pnpm run cypress:open
+    ```
 
 
 ## 8. Instructions for Running the Project
