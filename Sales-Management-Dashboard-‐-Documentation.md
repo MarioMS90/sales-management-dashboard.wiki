@@ -129,7 +129,6 @@ Due to Cypress not yet supporting component tests in Next.js 14 or higher ([see 
 2. Clone the repository:
    ```bash
    git clone https://github.com/MarioMS90/a-safe-technical-test
-   cd a-safe-technical-test
    ```
 
 3. Install project dependencies:
