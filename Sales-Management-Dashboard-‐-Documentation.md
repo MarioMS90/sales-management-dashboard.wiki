@@ -120,32 +120,57 @@ Due to Cypress not yet supporting component tests in Next.js 14 or higher ([see 
 
 ## 8. Instructions for Running the Project
 
-1. Ensure **Node.js** (version 18.18 or above) and **pnpm** are installed on your system.
-   - If not installed, download **Node.js** from [nodejs.org](https://nodejs.org/) and install **pnpm** globally using:
-     ```bash
+1. Ensure **Node.js** (version 18.18 or above) and **pnpm** are installed on your system.
+
+   - If not installed, download **Node.js** from [nodejs.org](https://nodejs.org/) and install **pnpm** globally using:
+     ```shell
      npm install -g pnpm
      ```
 
 2. Clone the repository:
-   ```bash
+
+   ```shell
    git clone https://github.com/MarioMS90/sales-management-dashboard
    ```
 
 3. Install project dependencies:
-   ```bash
+
+   ```shell
    pnpm install
    ```
 
-4. Start the local development server:
-   ```bash
+4. Create a project and a PostgreSQL database on Vercel:
+
+   Add the necessary keys to a .env.local file in the root of the project to set up the environment variables.
+
+5. Initialize the database structure and seed data:
+
+   Visit http://localhost:3000/seed to create the database tables and populate them with sample data.
+
+6. Start the local development server:
+
+   ```shell
    pnpm run dev
    ```
 
-5. To reset the database and seed it with new test data, visit:
-   [http://localhost:3000/seed](http://localhost:3000/seed)
-
    Default user for login:
-   - **Email**: `user@gmail.com`
-   - **Password**: `123456`
 
-The `.env.local` file is included in the repository to facilitate testing without additional setup.
+   - **Email**: `user@gmail.com`
+   - **Password**: `123456`
+
+7. To run the tests, use the following commands:
+
+   Unit tests:
+
+   ```shell
+   pnpm run test
+   ```
+
+   E2E tests:
+
+   ```shell
+   pnpm run build && pnpm run start
+
+   // In a new terminal, open Cypress:
+   pnpm run cypress:open
+   ```
