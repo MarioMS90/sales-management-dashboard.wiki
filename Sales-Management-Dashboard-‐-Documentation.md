@@ -35,7 +35,7 @@ The main folders in the project structure are:
 
 ## 2. Design Decisions
 
-This project primarily uses **SSR** for all components, limiting client components to essential cases. Server actions are used for server data access from client components, a recommended practice in recent Next.js versions with App Router, as it enables direct access to server data without setting up specific API routes (though it functions similarly under the hood).
+This project primarily uses **SSR** for all components, limiting client components to essential cases. Server functions are used for database data access, a recommended practice in recent Next.js versions with App Router.
 
 For authentication, the project uses **NextAuth.js v5** configured with the Credentials provider. The configuration is set up across two separate files for clarity and modularity, following NextAuth's recommendations:
 - `/src/auth.config.ts` defines the basic configuration, including a middleware to protect routes.
